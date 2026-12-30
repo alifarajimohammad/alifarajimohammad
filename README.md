@@ -1,48 +1,35 @@
-### Hi there 👋, my name is Ali
-#### I am a data analyst
+ Hi there 👋, my name is Ali
+ AI Data Analyst | Machine Learning & LLM Applications Developer
 
 ![me](https://github.com/alifarajimohammad/alifarajimohammad/blob/main/covid_us_ConfirmedCases_Anim.gif)
+
 👋 About Me
-I am a data analyst, researcher, and developer with expertise in machine learning, deep learning, time series forecasting, and automation. I also have experience in full-stack development, working with JavaScript and React to build interactive data-driven applications. My passion lies in leveraging AI, data analytics, and modern web technologies to solve complex problems.
+I build AI-powered analytics solutions that turn data into insights and decisions. My work combines data analysis, machine learning, time-series forecasting, and LLM-based agents with full-stack development (Python, React, TypeScript). I enjoy designing end-to-end systems — from data ingestion and semantic modeling to interactive dashboards and automated reporting.
 
-🔬 Research & Development Interests
-- Time Series Forecasting (LSTM, Transformer models, ARIMA)
-
-- Deep Learning & Neural Networks
-
-- Anomaly Detection & Pattern Recognition
-
-- Automation & ETL for Large-Scale Data Processing
-
-- Graph Theory & Network Analysis
-
-- Full-Stack Development for Data Applications
+🤖 What I Do
+- AI Agents & LLM Applications: LangGraph, tool calling, self-critique workflows, MCP servers
+- Data Analysis & Forecasting: statistical analysis, KPI modeling, anomaly detection, time-series forecasting (LSTM, Transformers, ARIMA)
+- Analytics Engineering: semantic KPI catalogs, SQL query generation, read-only data access, data quality checks
+- Full-Stack Development: FastAPI backends, React + TypeScript frontends, interactive charts
+- Automation & Reporting: Excel/PNG report generation, ETL pipelines, workflow automation
 
 💡 Skills & Tools
-- Programming: Python (TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy), R (tidyverse, ggplot2, forecast)
+- Programming: Python (Pandas, NumPy, SciPy, Scikit-learn, TensorFlow, PyTorch), R (tidyverse, ggplot2, forecast), SQL, JavaScript/TypeScript
+- AI & LLM: LangGraph, LangChain, OpenAI-compatible APIs, prompt engineering, semantic search, RAG, MCP
+- Web & Backend: FastAPI, Uvicorn, React.js, Node.js, Express.js, Vite
+- Data & Visualization: SQL Server, PyODBC, Matplotlib, Plotly, Seaborn, Excel automation (openpyxl, XlsxWriter)
+- Automation & ETL: Apache NiFi, OpenPyXL, workflow optimization
 
-- Web Development: JavaScript, React.js, Node.js, Express.js
+🚀 Featured Project
+Telecom AI Analyst — a bilingual (Persian/English) AI analyst for mobile-network KPIs. A LangGraph ReAct agent searches a semantic KPI catalog, runs read-only SQL on SQL Server, checks its own answer, and returns expert explanations, evidence tables, interactive charts, and Excel reports. FastAPI + React UI and an MCP server expose the same tools to any MCP-compatible client.
 
-- Machine Learning & AI: Supervised & Unsupervised Learning, Clustering, Anomaly Detection
+🎯 What You'll Find Here
+Projects in AI data analysis, LLM agents, forecasting, automation, and interactive data applications — with a focus on practical, scalable solutions for real-world data.
 
-- Big Data & Databases: SQL, PyODBC, Data Engineering Pipelines
+📩 Let's Connect
+I'm open to collaborations and discussions on AI, data analytics, LLM agents, and full-stack data applications.
 
-- Automation & ETL: Apache NiFi, OpenPyXL, Workflow Optimization
+Skills: Python | SQL | TypeScript/React | LangGraph | LLM Agents | Time-Series Forecasting | Data Visualization
 
-- Data Visualization: Matplotlib, Seaborn, Plotly, ggplot2
-
-🎯 What You’ll Find Here
-This GitHub showcases my work in data science, AI research, automation, and full-stack development. I focus on building scalable solutions for data processing, predictive modeling, and interactive web applications.
-
-📩 Let’s connect! I am open to collaborations and discussions on AI, data science, automation, and web development.
-
-Skills: Python/JavaScript/R/SQL/Node.js
-
-- 🔭 I’m currently working on NAK  
-- 🌱 I’m currently learning React 
-
-
-
-
-
--->
+- 🔭 I'm currently building AI analyst agents for telecom network KPIs
+- 🌱 I'm currently learning advanced LLM agent architectures and evaluation
